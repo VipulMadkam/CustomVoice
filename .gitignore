@@ -1,39 +1,7 @@
-# Python
+.venv/
+outputs/
+models/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-
-# Virtual Environment
-.venv/
-venv/
-
-# VS Code
-.vscode/
-
-# Model Files
-models/
-
-# Generated Audio
-outputs/*.wav
-outputs/*.mp3
-
-# Voices (contains personal audio)
-voices/*/reference.wav
-voices/*/reference.mp3
-
-# Windows
-Thumbs.db
-Desktop.ini
-
-# Logs
-*.log
-
-# Cache
-.cache/
-
-# HuggingFace
-.huggingface/
-
-# Environment
-.env
+*.wav
+*.mp3
