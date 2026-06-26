@@ -8,7 +8,7 @@ Initial Release
 
 - Qwen3-TTS integration
 - CUDA support
-- Voice profile management
 - Voice cloning
-- WAV generation
-- Automatic model verification
+- Voice profile loading
+- Offline speech generation
+- WAV export
